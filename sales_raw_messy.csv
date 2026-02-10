@@ -1,0 +1,10 @@
+,OrderID,CustomerName,Product,Quantity,Price,OrderDate
+0,101.0,Alice,Linux,1.0,800,01-08-2025
+1,102.0,Bob,IPhone,2.0,500,02-08-2025
+2,103.0,Charlie,Redmi Tablet,3.0,300,02-08-2025
+3,104.0,David,Linux,2.0,850,03-Aug-25
+4,105.0,Eve,One Plus Headset,2.0,900,04-08-2025
+5,,Frank,IPhone,1.0,550,05-08-2025
+6,106.0,Frank,IPhone,3.0,550,06-08-2025
+7,107.0,Grace,Redmi Tablet,,320,08-06-2025
+8,108.0,Helen,Linux,2.0,900,07-08-2025
